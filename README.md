@@ -34,4 +34,4 @@ live in [`templates/`](templates/).
 _TODO: add badges as they are earned (SC-300, ISO 27001 LI, SC-200, SC-500, AWS SCS)._
 
 ## Contact
-_TODO: LinkedIn / email._
+[LinkedIn](https://www.linkedin.com/in/%C5%BEan-kone%C4%8Dnik-469b28a0/) / [konecnik.zan10@gmail.com](mailto:konecnik.zan10@gmail.com)
