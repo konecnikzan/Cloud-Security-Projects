@@ -1,0 +1,45 @@
+# --- Secrets and credentials ---
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+*.key
+*.p12
+*.publishsettings
+secrets.*
+
+# --- Client / tenant data: never commit ---
+**/client-data/
+**/raw-exports/
+**/test-results/
+*.tenant.json
+
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# --- Android / Gradle ---
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

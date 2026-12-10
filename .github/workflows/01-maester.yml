@@ -1,0 +1,20 @@
+name: 01-maester
+
+# Manual-only until the lab and OIDC federated credentials are set up.
+# Then: schedule (cron), azure/login with OIDC, run Maester, upload the HTML report as an artifact.
+on:
+  workflow_dispatch:
+  # push:
+  #   paths:
+  #     - "01-m365-baseline-as-code/**"
+
+permissions:
+  id-token: write   # OIDC to Azure / AWS
+  contents: read
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "TODO - implement 01-maester"

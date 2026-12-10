@@ -1,0 +1,16 @@
+[project]
+name = "nis2-gap"
+version = "0.1.0"
+description = "Local-LLM assistant that drafts NIS2 / ZInfV-1 gap reports from Maester results"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+nis2-gap = "nis2_gap.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

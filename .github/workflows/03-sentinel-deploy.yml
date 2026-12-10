@@ -1,0 +1,20 @@
+name: 03-sentinel-deploy
+
+# Manual-only until the lab and OIDC federated credentials are set up.
+# Then: validate KQL rules, deploy infra/main.bicep and detections to the lab workspace.
+on:
+  workflow_dispatch:
+  # push:
+  #   paths:
+  #     - "03-sentinel-detections-as-code/**"
+
+permissions:
+  id-token: write   # OIDC to Azure / AWS
+  contents: read
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "TODO - implement 03-sentinel-deploy"

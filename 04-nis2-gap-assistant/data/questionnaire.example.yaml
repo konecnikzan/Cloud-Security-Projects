@@ -1,0 +1,10 @@
+# Answers for measures that cannot be tested technically. Synthetic example.
+organisation:
+  name: Example d.o.o.
+  employees: 85
+measures:
+  security_policy_approved_by_management: false
+  supplier_security_requirements_in_contracts: partial
+  management_training_last_date: null
+  incident_response_plan_exists: false
+  backup_restore_tested: true

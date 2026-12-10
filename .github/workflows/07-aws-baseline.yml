@@ -1,0 +1,20 @@
+name: 07-aws-baseline
+
+# Manual-only until the lab and OIDC federated credentials are set up.
+# Then: terraform fmt/validate/plan with aws-actions/configure-aws-credentials (OIDC).
+on:
+  workflow_dispatch:
+  # push:
+  #   paths:
+  #     - "07-aws-security-baseline/**"
+
+permissions:
+  id-token: write   # OIDC to Azure / AWS
+  contents: read
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "TODO - implement 07-aws-baseline"
