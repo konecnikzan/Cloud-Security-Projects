@@ -16,8 +16,9 @@ client-style deliverable.
 | 06 | [CRA-ready Android pipeline](06-android-cra-pipeline/) | Gradle, CycloneDX, OSV-Scanner, MASVS | CRA product security | Planned |
 | 07 | [AWS security baseline](07-aws-security-baseline/) | Terraform, GuardDuty, Security Hub, Prowler | AWS posture review | Planned |
 
-Reusable consulting templates (authorization letter, findings report, risk register)
-live in [`templates/`](templates/).
+Audit method and reusable templates (scope and authorization, finding format, severity
+rating, evidence handling, report outline, risk register) live in
+[`00-methodology/`](00-methodology/). Every engagement and project uses them.
 
 ## Repository conventions
 
